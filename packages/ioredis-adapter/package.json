@@ -40,7 +40,7 @@
   "devDependencies": {
     "@type-cacheable/core": "workspace:*",
     "@types/ioredis": "^5.0.0",
-    "ioredis": "^5.10.0",
+    "ioredis": "^6.2.0",
     "typescript": "^5.9.3"
   },
   "peerDependencies": {
